@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "velox-visuals",
+  "version": "${version}",
+  "name": "Velox Visuals",
+  "description": "Modular PvP visual mod for Minecraft Fabric 1.21.4.",
+  "authors": [
+    "Velox"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.veloxvisuals.VeloxVisualsClient"
+    ]
+  },
+  "mixins": [
+    "velox-visuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
